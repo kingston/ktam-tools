@@ -197,6 +197,13 @@ export function generateTypescriptEslintConfig(options = []) {
 
         // Prevents returning undefined from functions which Typescript assumes is void
         'unicorn/no-useless-undefined': 'off',
+
+        // Exempt `__mocks__` directories, whose name is required by Vitest/Jest and
+        // whose files mirror the module names they mock
+        'unicorn/filename-case': [
+          'error',
+          { case: 'kebabCase', ignore: [/^__mocks__$/] },
+        ],
       },
     },
 
