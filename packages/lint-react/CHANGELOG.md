@@ -1,5 +1,12 @@
 # @ktam/lint-react
 
+## 0.8.2
+
+### Patch Changes
+
+- Updated dependencies [9d9e5f6]
+  - @ktam/lint-node@0.7.2
+
 ## 0.8.1
 
 ### Patch Changes
