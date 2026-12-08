@@ -1,5 +1,11 @@
 # @ktam/lint-node
 
+## 0.7.2
+
+### Patch Changes
+
+- 9d9e5f6: Exempt `__mocks__` directories from `unicorn/filename-case`, which now also checks directory names and flagged the name Vitest requires for manual mocks.
+
 ## 0.7.1
 
 ### Patch Changes
